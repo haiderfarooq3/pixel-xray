@@ -8,6 +8,10 @@ It's a free Claude Code skill. No paid APIs, no API keys, no stock footage, no v
 
 Demo: [docs/demo.mp4](docs/demo.mp4), a 540x960 preview of the example "How does a quartz watch keep time?" (35 s; the full render is 1080x1920 at 60 fps, with a pixel-exact 2160x3840 master). The facts in it and where they come from are in [examples/quartz-watch/sources.md](examples/quartz-watch/sources.md).
 
+Demo Short: [How a quartz watch counts one second](https://youtube.com/shorts/5FJ5Y2aYipI) (public from December 11, 2026).
+
+Write-up: https://haiderfarooq.dev/blog/pixel-xray-x-ray-how-it-works-shorts-in-code
+
 ## What you get
 
 - A recipe that works for any gadget: build the object from parts, say which shell turns to glass, list the parts to label, write 3 step banners, and describe the slow-motion timeline. The skill does the rest.
