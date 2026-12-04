@@ -69,7 +69,7 @@ used anywhere in this repo; everything here is rebuilt from scratch in code. The
 - The same ingredients, rebuilt as a recipe for any gadget: a parts model, x-ray layers with a scan
   line, a parts list with labels, step banners, and a speed/counter HUD driven by one machine clock
   (`engine/kit/clock.js`), so the animation and the counter can never disagree.
-- Our own palette, our own icons, OFL pixel fonts (Jersey 10, Micro 5, Press Start 2P), our own music.
+- Our own palette, our own icons, OFL pixel fonts (Jersey 10, Micro 5), our own music.
 - `pixel-xray check` enforces what the reference does by eye: text inside the Shorts safe zone, no
   overlaps, every text on screen long enough to read (0.3 s a word, at least 1.2 s), counter = motion,
   a HUD that never jitters, and identical frames on every render.

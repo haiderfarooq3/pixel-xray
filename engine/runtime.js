@@ -260,7 +260,7 @@ window.textSpans = () => SHOTS.flatMap((sh) => sh.els.filter((e) => e.read).flat
 // and compare with the number the HUD shows at the same moment
 window.syncProbe = (ts) => ts.map((t) => { const h = CLOCK.hud(t), d = 1 / 240, a = simAt(t), b = simAt(t + d); const cycles = (CLOCK.rate * (b.tau - a.tau)); return { t, shown: Math.round(h.value), measured: cycles / d, label: h.label }; });
 window.captionsSrt = () => {
-  const spans = window.textSpans().filter((s) => s.kind === 'title' || s.kind === 'banner' || s.kind === 'sub').sort((a, b) => a.t0 - b.t0);
+  const spans = window.textSpans().filter((s) => s.kind === 'title' || s.kind === 'banner' || s.kind === 'sub').map((s) => ({ ...s, t0: Math.max(0, s.t0), t1: Math.min(s.t1, DURATION) })).filter((s) => s.t1 > s.t0).sort((a, b) => a.t0 - b.t0);
   const ts = (x) => { const ms = Math.round(x * 1000), h = Math.floor(ms / 3600000), m = Math.floor(ms / 60000) % 60, s = Math.floor(ms / 1000) % 60; return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')},${String(ms % 1000).padStart(3, '0')}`; };
   return spans.map((s, i) => `${i + 1}\n${ts(s.t0)} --> ${ts(s.t1)}\n${s.text}\n`).join('\n');
 };
