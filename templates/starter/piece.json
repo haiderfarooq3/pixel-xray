@@ -1,0 +1,9 @@
+{
+  "name": "starter",
+  "title": "How does it work?",
+  "fps": 60,
+  "bpm": 120,
+  "duration": 16,
+  "music": { "seed": "starter", "prog": "bounce", "root": 62 },
+  "tickMaxSlow": 0
+}

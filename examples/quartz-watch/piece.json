@@ -1,0 +1,9 @@
+{
+  "name": "quartz-watch",
+  "title": "How does a quartz watch keep time?",
+  "fps": 60,
+  "bpm": 120,
+  "duration": 35,
+  "music": { "seed": "tick-tock", "prog": "bright", "root": 60 },
+  "tickMaxSlow": 1.5
+}

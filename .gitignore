@@ -1,0 +1,11 @@
+node_modules/
+renders/
+frames-cache/
+_refframes/
+*.wav
+*.mp4
+!docs/demo.mp4
+sheet*.png
+still*.png
+.DS_Store
+
