@@ -100,3 +100,5 @@ See [SKILL.md](SKILL.md) for the whole kit, [references/look-breakdown.md](refer
 ## License
 
 MIT. See [NOTICE.md](NOTICE.md).
+
+Want one made for your product or channel instead? [Pick a style and say what it's for](https://haiderfarooq.dev/content?style=pixel-xray#start).
