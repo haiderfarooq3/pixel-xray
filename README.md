@@ -101,4 +101,4 @@ See [SKILL.md](SKILL.md) for the whole kit, [references/look-breakdown.md](refer
 
 MIT. See [NOTICE.md](NOTICE.md).
 
-Want one made for your product or channel instead? [Pick a style and say what it's for](https://haiderfarooq.dev/content?style=pixel-xray#start).
+Want one made for your product or channel instead? [Pick a style and say what it's for](https://haiderfarooq.dev/content?style=pixel-xray#start). Or ask for [a style of your own](https://haiderfarooq.dev/content?style=own#start), as finished videos or as a skill like this one.
